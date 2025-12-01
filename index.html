@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daniel Jason Chinaza Osondu - Pioneering Technologist, Visionary Entrepreneur, and Creative Polymath. Founder & CEO of Polymathic Mind LTD.">
+  <meta name="keywords" content="Daniel Jason Chinaza Osondu, Polymathic Mind, Venture Architecture, Information Sourcing, Entrepreneur, Technologist, Creative Polymath">
+  <meta name="author" content="Daniel Jason Chinaza Osondu">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+  <title>Daniel Jason Chinaza Osondu</title>
+</head>
+<body>
+    <style>
+        /* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar Styles */
+.navbar-brand img {
+  max-height: 40px;
+  width: auto;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ec5b53; /* subtle hover effect */
+}
+
+/* Call-to-action button */
+.btn-primary:hover {
+  background-color: #ec5b53 !important; /* darken slightly on hover */
+  color: #fff !important;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .navbar-nav .nav-item {
+    margin-bottom: 10px;
+  }
+
+  .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* Hero Section */
+#hero {
+  background: url('IMG_5339.jpeg') no-repeat center top;
+  background-size: cover;
+  background-attachment: scroll; /* use 'fixed' if you want parallax */
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  padding: 80px 0;
+  position: relative;
+  color: #002d5b;
+}
+
+/* Optional: subtle overlay for readability */
+#hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); /* dark overlay for contrast */
+  z-index: 1;
+}
+
+/* Hero Left Side stays above overlay */
+.hero-left {
+  position: relative;
+  z-index: 2;
+}
+
+/* Circle */
+.intro-circle {
+  width: 50px;
+  height: 50px;
+  background-color: #ec5b53;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+  animation: pulseCircle 2s infinite;
+}
+
+.small-text {
+  color: #ec5b53;
+  font-weight: 600;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+/* Hero Title */
+.hero-title {
+  font-weight: 700;
+  font-size: 48px;
+  color: #fff; /* Ensure visibility */
+  line-height: 1.2;
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+
+.hero-title span {
+  display: block;
+  font-size: 56px;
+}
+
+/* Hero Description */
+.hero-description {
+  font-size: 18px;
+  color: #fff;
+  max-width: 500px;
+  animation: fadeInUp 1.5s ease forwards;
+  opacity: 0;
+}
+
+/* Buttons */
+.hero-buttons .btn-hero {
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  animation: pulseButton 2s infinite;
+}
+
+.btn-primary {
+  background-color: #ec5b53;
+  border: none;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #d04845;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid #ec5b53;
+  color: #ec5b53;
+}
+
+.btn-secondary:hover {
+  background-color: #ec5b53;
+  color: #fff;
+}
+
+/* Right Hero Image */
+.hero-right {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-img {
+  max-width: 100%;
+  animation: fadeInRight 1.5s ease forwards;
+  opacity: 0;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInRight {
+  0% { opacity: 0; transform: translateX(50px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulseButton {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes pulseCircle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-title span {
+    font-size: 42px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .hero-buttons .btn-hero {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  #hero {
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .hero-left, .hero-right {
+    text-align: center;
+  }
+
+  .hero-right {
+    margin-top: 40px;
+  }
+}
+
+
+
+
+
+
+
+#design-query {
+  background-color: #fff;
+  color: #000a2d;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  padding: 100px 0;
+}
+
+.left-title, .right-title {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.left-paragraph {
+  font-size: 18px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+  margin-bottom: 18px;
+  color: #000a2d;
+  transition: transform 0.3s ease;
+}
+
+.left-paragraph:hover {
+  transform: translateX(3px);
+}
+
+.right-subtext {
+  font-size: 16px;
+  color: grey;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.consult-link {
+  display: inline-block;
+  font-weight: 600;
+  color: #fff;
+  background-color: #000a2d;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: all 0.4s ease;
+}
+
+.consult-link:hover {
+  background-color: #ec5b53;
+  transform: scale(1.05);
+}
+
+/* Scroll Animations */
+.scroll-animation {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease-out;
+}
+
+.scroll-animation.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-left {
+  transform: translateX(-50px);
+}
+
+.fade-in-left.visible {
+  transform: translateX(0);
+}
+
+.fade-in-right {
+  transform: translateX(50px);
+}
+
+.fade-in-right.visible {
+  transform: translateX(0);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .left-title, .right-title {
+    font-size: 30px;
+  }
+
+  .left-paragraph {
+    font-size: 16px;
+  }
+
+  .consult-link {
+    padding: 12px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  #design-query {
+    text-align: center;
+  }
+
+  .scroll-animation {
+    transform: translateY(20px);
+  }
+}
+
+#services {
+  background-color: #fff;
+  color: #000a2d;
+  font-family: 'Poppins', sans-serif;
+  padding: 100px 0;
+}
+
+.services-heading {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 60px;
+  line-height: 1.2;
+}
+
+.service-card {
+  background-color: #f8f8f8;
+  padding: 40px 30px;
+  text-align: center;
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  height: 100%;
+}
+
+.service-card:hover {
+  background-color: #ec5b53;
+  color: #fff;
+}
+
+.service-card:hover .service-icon {
+  background-color: #fff;
+  color: #ec5b53;
+}
+
+.service-icon {
+  font-size: 60px;
+  font-weight: 700;
+  color: #ec5b53;
+  margin-bottom: 25px;
+  width: 100px;
+  height: 100px;
+  line-height: 100px;
+  border-radius: 50%;
+  background-color: #fff;
+  margin-left: auto;
+  margin-right: auto;
+  transition: all 0.4s ease;
+}
+
+.service-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.service-desc {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #000a2d;
+}
+
+/* Scroll Animations */
+.scroll-animation {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out;
+}
+
+.scroll-animation.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in-up { transform: translateY(50px); }
+.fade-in-up.visible { transform: translateY(0); }
+
+/* Responsive */
+@media (max-width: 992px) {
+  .services-heading { font-size: 32px; margin-bottom: 50px; }
+  .service-card { padding: 35px 25px; }
+  .service-icon { font-size: 50px; width: 90px; height: 90px; line-height: 90px; }
+}
+
+@media (max-width: 768px) {
+  #services { text-align: center; }
+  .service-card { margin: 0 auto; margin-bottom: 25px; }
+}
+
+
+
+/* ------------------------------
+   GLOBAL STYLES FOR THIS SECTION
+---------------------------------*/
+#amazing-services {
+    background: #ffffff;
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 38px;
+    font-weight: 700;
+    color: #000a2d;
+    letter-spacing: 1px;
+}
+
+.highlight-text {
+    color: #ec5b53;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ------------------------------
+     FILTER BUTTONS DESIGN  
+---------------------------------*/
+.filter-controls {
+    margin-top: 40px;
+}
+
+.filter-btn {
+    background: #f4f4f4;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 40px;
+    font-size: 15px;
+    color: #000a2d;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: #ec5b53;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.filter-btn.active {
+    background: #ec5b53;
+    color: #fff;
+}
+
+/* ------------------------------
+        SERVICES GRID  
+---------------------------------*/
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-item {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    border-radius: 18px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.service-item:hover {
+    transform: scale(1.03);
+}
+
+/* Hover Overlay */
+.service-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0);
+    transition: 0.4s ease;
+}
+
+.service-item:hover::before {
+    background: rgba(0,0,0,0.4);
+}
+
+/* ------------------------------
+        LIGHTBOX MODAL  
+---------------------------------*/
+.lightbox-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    background: rgba(0,0,0,0.75);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.lightbox-content {
+    background: #fff;
+    border-radius: 15px;
+    max-width: 850px;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    animation: fadeInScale 0.35s ease;
+}
+
+.lightbox-image {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.lightbox-close {
+    background: #ec5b53;
+    border: none;
+    color: white;
+    font-size: 22px;
+    padding: 5px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    float: right;
+    margin-top: -10px;
+}
+
+.lightbox-title {
+    font-size: 24px;
+    color: #000a2d;
+    font-weight: 700;
+}
+
+.lightbox-description {
+    color: #444;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+/* Lightbox Animation */
+@keyframes fadeInScale {
+    from {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* ------------------------------
+        MEDIA QUERIES  
+---------------------------------*/
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 30px;
+    }
+
+    .filter-btn {
+        padding: 9px 18px;
+        font-size: 14px;
+    }
+
+    .service-item {
+        height: 260px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-title {
+        font-size: 26px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+#testimonials {
+    background: #ffffff;
+    padding: 80px 0;
+}
+
+.testimonial-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #000a2d;
+    letter-spacing: 1px;
+}
+
+.arrow-btn {
+    background: #ec5b53;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.arrow-btn:hover {
+    transform: scale(1.1);
+    background: #d53f38;
+}
+
+/* Carousel Wrapper */
+.testimonial-wrapper {
+    overflow: hidden;
+    position: relative;
+}
+
+.testimonial-track {
+    display: flex;
+    gap: 25px;
+    transition: transform 0.45s ease;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+    background: #f7f7f7;
+    border-radius: 20px;
+    padding: 30px;
+    min-width: 350px;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.client-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.client-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000a2d;
+    margin-bottom: 3px;
+}
+
+.client-role {
+    color: #ec5b53;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.client-text {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonial-card {
+        min-width: 290px;
+        max-width: 290px;
+    }
+
+    .testimonial-title {
+        font-size: 28px;
+    }
+}
+
+
+
+.partners-section {
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+.partners-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #000a2d;
+    margin-bottom: 45px;
+    letter-spacing: 1px;
+}
+
+.partners-slider {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+
+.partners-track {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    width: calc(200%); /* Track holds both original + duplicate */
+    animation: slidePartners 30s linear infinite;
+}
+
+.partner-logo {
+    height: 70px;
+    object-fit: contain;
+    transition: 0.3s ease;
+    filter: grayscale(80%);
+}
+
+.partner-logo:hover {
+    transform: scale(1.1);
+    filter: grayscale(0%);
+}
+
+/* Smooth continuous scrolling */
+@keyframes slidePartners {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .partner-logo {
+        height: 50px;
+    }
+    .partners-title {
+        font-size: 26px;
+    }
+}
+
+
+
+.work-together-section {
+    padding: 100px 0;
+    background: #f9f9ff;
+}
+
+.work-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.work-left {
+    flex: 1;
+}
+
+.work-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #000a2d;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.work-text {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.signature {
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: "Great Vibes", cursive;
+    color: #ec5b53;
+    font-weight: 600;
+}
+
+/* FORM */
+.work-right {
+    flex: 1;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 16px;
+    border: 1.5px solid #ccc;
+    border-radius: 8px;
+    background: transparent;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group textarea {
+    height: 120px;
+    resize: none;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    font-size: 14px;
+    color: #666;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+/* Floating label effect */
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+    top: -10px;
+    left: 10px;
+    background: #fff;
+    padding: 0 6px;
+    font-size: 12px;
+    color: #ec5b53;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #ec5b53;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #c84333;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .work-wrapper {
+        flex-direction: column;
+    }
+
+    .work-right {
+        margin-top: 30px;
+    }
+}
+
+
+
+.email-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none; /* hidden by default */
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+.email-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.modal-loading p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #002d5b;
+  animation: pulse 1.5s infinite;
+}
+
+.modal-message p {
+  font-size: 18px;
+  color: #002d5b;
+  margin-bottom: 20px;
+}
+
+.modal-message button {
+  padding: 10px 20px;
+  background-color: #ec5b53;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.modal-message button:hover {
+  background-color: #d04845;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { opacity: 0.7; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#footer {
+  background-color: #ec5b53;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+.footer-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-bio {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-socials a {
+  color: #fff;
+  font-size: 24px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  transform: scale(1.2);
+  color: #002d5b;
+}
+
+.footer-socials i + span {
+  margin-left: 5px;
+}
+
+.footer-divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 30px 0 20px;
+}
+
+.footer-note {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .footer-bio {
+    max-width: 100%;
+  }
+
+  .footer-socials a {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  #footer {
+    text-align: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+
+  .footer-socials a {
+    margin: 8px;
+  }
+}
+
+
+
+
+
+    </style>
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="container-fluid">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+          <!-- Logo -->
+          <a class="navbar-brand" href="index.html">
+            <img src="https://preview.colorlib.com/theme/personalportfolio/assets/img/logo/logo.png" alt="Daniel Jason Chinaza Osondu Logo" class="logo" height="60">
+          </a>
+
+          <!-- Toggler for mobile -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Navbar links -->
+          <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav align-items-center">
+              <li class="nav-item">
+                <a class="nav-link text-dark fw-semibold" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark fw-semibold" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark fw-semibold" href="#services">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark fw-semibold" href="#portfolio">Portfolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark fw-semibold" href="#contact">Contact</a>
+              </li>
+              <li class="nav-item ms-3">
+                <a class="btn btn-primary text-white fw-bold" href="#consultation" style="background-color:#ec5b53; border: none;">
+                  Book a Consultation
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+<!-- Hero Section -->
+<section id="hero" class="d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Left Side -->
+      <div class="col-lg-6 hero-left text-start">
+        <div class="intro-circle mb-3"></div>
+        <span class="small-text">GET EVERY SINGLE SOLUTIONS</span>
+        
+        <h1 class="hero-title mt-3">
+          I'm Technologist <br>
+          <span>DANIEL Osondu Chinaza</span>
+        </h1>
+
+        <p class="hero-description mt-3">
+          Pioneering Technologist, Visionary Entrepreneur, and Creative Polymath. 
+          Transforming ideas into scalable business solutions with intelligence and creativity.
+        </p>
+
+        <div class="hero-buttons mt-4">
+          <a href="#about" class="btn btn-hero btn-primary me-3">Learn More</a>
+          <a href="#contact" class="btn btn-hero btn-secondary">Contact</a>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Below Hero Section -->
+<section id="design-query" class="pt-5 pb-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Side: Text & Paragraphs -->
+      <div class="col-lg-6 col-md-12 mb-4 scroll-animation fade-in-left">
+        <h2 class="left-title">Designing With Passion <br>While Exploring The World.</h2>
+        <p class="left-paragraph">
+          Creativity is more than a skill; it’s a lifestyle. Every project is a chance to innovate, every design a reflection of passion.
+        </p>
+        <p class="left-paragraph">
+          We turn ideas into visual realities, exploring the world for inspiration and delivering experiences that captivate and inspire.
+        </p>
+      </div>
+
+      <!-- Right Side: Queries & Contact -->
+      <div class="col-lg-6 col-md-12 scroll-animation fade-in-right">
+        <h2 class="right-title">Any Type Of Query <br>& Discussion.</h2>
+        <p class="right-subtext">Late talk with me</p>
+        <a href="https://instagram.com/itzboy_jason" target="_blank" class="consult-link">Consult@Instagram</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Services Section -->
+<section id="services" class="pt-5 pb-5">
+  <div class="container">
+
+    <!-- Heading -->
+    <div class="row mb-5 scroll-animation fade-in-up">
+      <div class="col-12 text-center">
+        <h2 class="services-heading">What Services You Will Get from Polymathic Minds!</h2>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Card 1 -->
+      <div class="col-lg-4 col-md-6 scroll-animation fade-in-up">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h4 class="service-title">Venture Architecture</h4>
+          <p class="service-desc">Systematic design of business structures, growth models, and market entry strategies.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 col-md-6 scroll-animation fade-in-up">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h4 class="service-title">Information Sourcing</h4>
+          <p class="service-desc">Extraction and interpretation of high-value data for strategic business decisions.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 col-md-6 scroll-animation fade-in-up">
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <h4 class="service-title">Creative Consulting</h4>
+          <p class="service-desc">Innovative solutions and creative guidance for business growth and brand development.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Amazing Services Section -->
+<section id="amazing-services" class="py-5">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-4">
+            <h2 class="section-title">
+                What Amazing <span class="highlight-text">Services</span> You Will Get From Us
+            </h2>
+            <p class="section-subtitle mt-3">
+                Explore a wide range of high-quality services crafted to elevate your brand, business, and creative vision.
+            </p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls mb-5">
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="bi bi-grid-fill me-2"></i>All
+                </button>
+
+                <button class="filter-btn" data-filter="branding">
+                    <i class="bi bi-bullseye me-2"></i>Branding
+                </button>
+
+                <button class="filter-btn" data-filter="marketing">
+                    <i class="bi bi-megaphone-fill me-2"></i>Marketing
+                </button>
+
+                <button class="filter-btn" data-filter="design">
+                    <i class="bi bi-brush-fill me-2"></i>Design
+                </button>
+
+                <button class="filter-btn" data-filter="consulting">
+                    <i class="bi bi-briefcase-fill me-2"></i>Consulting
+                </button>
+
+                <button class="filter-btn" data-filter="strategy">
+                    <i class="bi bi-lightning-charge-fill me-2"></i>Strategy
+                </button>
+
+                <button class="filter-btn" data-filter="creative">
+                    <i class="bi bi-stars me-2"></i>Creative Work
+                </button>
+            </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="services-grid">
+
+            <!-- Branding -->
+            <div class="service-item branding" 
+                data-title="Brand Identity" 
+                data-description="Unique visual identity to elevate your brand." 
+                style="background-image: url('https://th.bing.com/th/id/R.62289583b112419f3e05ee6b6fa9d300?rik=36yvhHE9RTt%2fuA&pid=ImgRaw&r=0');">
+            </div>
+
+            <!-- Marketing -->
+            <div class="service-item marketing"
+                data-title="Digital Marketing"
+                data-description="Boosting business visibility through modern marketing tools."
+                style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.f1oI84vkggDkNT-aOJxPEwHaEf?rs=1&pid=ImgDetMain&o=7&rm=3');">
+            </div>
+
+            <!-- Design -->
+            <div class="service-item design"
+                data-title="Creative Design"
+                data-description="Stunning visuals that capture attention and communicate value."
+                style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.khhWr_-uxtOhEFZgE3eDTAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3');">
+            </div>
+
+            <!-- Consulting -->
+            <div class="service-item consulting"
+                data-title="Professional Consulting"
+                data-description="Helping businesses grow through expert guidance."
+                style="background-image: url('https://th.bing.com/th/id/R.cb625206fabe81bdd038700554c5d3fa?rik=mtxglg7AimPX4g&pid=ImgRaw&r=0');">
+            </div>
+
+            <!-- Strategy -->
+            <div class="service-item strategy"
+                data-title="Business Strategy"
+                data-description="Strategic planning that ensures long-term success."
+                style="background-image: url('https://th.bing.com/th/id/R.b5d300043b179462c60fbe940364e240?rik=AiVyb6YkB%2bW2bA&riu=http%3a%2f%2fwww.virginmediao2business.co.uk%2finsights%2fguides%2fbusiness-broadband-guide.img.png%2f1705053582027.jpg&ehk=aL0xLD2r%2fQ1U0%2bTdAIRVTla0kefYUZpF%2bEVMPv9HlQk%3d&risl=&pid=ImgRaw&r=0');">
+            </div>
+
+            <!-- Creative -->
+            <div class="service-item creative"
+                data-title="Creative Concepts"
+                data-description="Artistic and experimental visuals tailored to brand identity."
+                style="background-image: url('https://www.consumerbrandbuilders.com/wp-content/uploads/2012/05/Brand-Concept-1.jpg');">
+            </div>
+
+            <!-- Extra Brand -->
+            <div class="service-item branding"
+                data-title="Product Branding"
+                data-description="High-definition product visuals for brand campaigns."
+                style="background-image: url('https://www.consumerbrandbuilders.com/wp-content/uploads/2012/05/Brand-Concept-1.jpg');">
+            </div>
+
+            <!-- Extra Design -->
+            <div class="service-item design"
+                data-title="Modern UI/UX"
+                data-description="User-centered digital experience design."
+                style="background-image: url('https://tse4.mm.bing.net/th/id/OIP.uoorexdE_jdJ8TYwaqp93QHaEr?rs=1&pid=ImgDetMain&o=7&rm=3');">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal">
+        <div class="lightbox-overlay"></div>
+        
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <img class="lightbox-image" src="" alt="">
+            
+            <div class="lightbox-details">
+                <h3 class="lightbox-title"></h3>
+                <p class="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="testimonials" class="py-5">
+    <div class="container">
+
+        <div class="row align-items-center justify-content-between mb-4">
+            <!-- Heading -->
+            <div class="col-md-7">
+                <h2 class="testimonial-title">Some Positive Feedback That Encourage Us</h2>
+            </div>
+
+            <!-- Arrows -->
+            <div class="col-md-5 text-md-end mt-3 mt-md-0">
+                <button class="arrow-btn" id="prevBtn"><i class="bi bi-arrow-left"></i></button>
+                <button class="arrow-btn" id="nextBtn"><i class="bi bi-arrow-right"></i></button>
+            </div>
+        </div>
+
+        <!-- Carousel Wrapper -->
+        <div class="testimonial-wrapper">
+            <div class="testimonial-track">
+
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=15" class="client-img" alt="">
+                    <h4 class="client-name">David Williams</h4>
+                    <p class="client-role">Brand Strategist</p>
+                    <p class="client-text">
+                        Working with Polymathic Minds completely changed the direction of our company branding.  
+                        Their professionalism and creativity are unmatched.
+                    </p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=20" class="client-img" alt="">
+                    <h4 class="client-name">Aisha Ahmed</h4>
+                    <p class="client-role">Digital Marketer</p>
+                    <p class="client-text">
+                        Their ideas are fresh, their delivery is excellent, and their customer relationship is top-tier.
+                        I strongly recommend their services.
+                    </p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=34" class="client-img" alt="">
+                    <h4 class="client-name">Michael Johnson</h4>
+                    <p class="client-role">Content Creator</p>
+                    <p class="client-text">
+                        I'm amazed at their ability to turn simple concepts into powerful, market-ready solutions.
+                    </p>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=12" class="client-img" alt="">
+                    <h4 class="client-name">Sophia Martinez</h4>
+                    <p class="client-role">Entrepreneur</p>
+                    <p class="client-text">
+                        Extremely reliable! They deliver exactly what they promise, and even more.
+                    </p>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=25" class="client-img" alt="">
+                    <h4 class="client-name">Samuel Ade</h4>
+                    <p class="client-role">Tech Consultant</p>
+                    <p class="client-text">
+                        Their work ethic and passion can be felt in every project they handle.  
+                        Highly impressed.
+                    </p>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=48" class="client-img" alt="">
+                    <h4 class="client-name">Emily Carter</h4>
+                    <p class="client-role">Business Coach</p>
+                    <p class="client-text">
+                        Polymathic Minds brings clarity and purpose to every creative process.  
+                        Outstanding team!
+                    </p>
+                </div>
+
+                <!-- Testimonial 7 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=38" class="client-img" alt="">
+                    <h4 class="client-name">Jonathan Green</h4>
+                    <p class="client-role">Marketing Expert</p>
+                    <p class="client-text">
+                        I love the simplicity, accuracy, and modern approach used in every project.  
+                        Very innovative group.
+                    </p>
+                </div>
+
+                <!-- Testimonial 8 -->
+                <div class="testimonial-card">
+                    <img src="https://i.pravatar.cc/150?img=50" class="client-img" alt="">
+                    <h4 class="client-name">Fatima Musa</h4>
+                    <p class="client-role">Creative Designer</p>
+                    <p class="client-text">
+                        Their services have helped me scale my business effortlessly.  
+                        I'm grateful for their support.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="partners-section py-5">
+    <div class="container text-center">
+        <h2 class="partners-title">Some of Our Esteemed Partners</h2>
+
+        <div class="partners-slider">
+            <div class="partners-track">
+                <!-- Original Logos -->
+                <img src="https://th.bing.com/th/id/R.e402f2a54b61c2f95f2f074ee9ce3d2b?rik=aueV6A61Img%2f2A&pid=ImgRaw&r=0" class="partner-logo" alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.RpJtkWcQJSC-6yx4N-4tDQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.MYlA5_JPaAt6wnZ2KDsJ9gHaFI?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.tmHGDuH3EwVo5VrJdaPfegHaEV?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.ww5epSjY9Js_6Y9Td9w2DQHaER?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.ww5epSjY9Js_6Y9Td9w2DQHaER?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+
+                <!-- Duplicate Logos for seamless infinity -->
+                <img src="https://th.bing.com/th/id/R.e402f2a54b61c2f95f2f074ee9ce3d2b?rik=aueV6A61Img%2f2A&pid=ImgRaw&r=0" class="partner-logo" alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.RpJtkWcQJSC-6yx4N-4tDQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.MYlA5_JPaAt6wnZ2KDsJ9gHaFI?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.tmHGDuH3EwVo5VrJdaPfegHaEV?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.ww5epSjY9Js_6Y9Td9w2DQHaER?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.ww5epSjY9Js_6Y9Td9w2DQHaER?rs=1&pid=ImgDetMain&o=7&rm=3" class="partner-logo" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+<section class="work-together-section">
+    <div class="container work-wrapper">
+        
+        <!-- LEFT SIDE -->
+        <div class="work-left">
+            <h2 class="work-title">
+                If Not Now, When? <br>
+                Let’s Work Together!
+            </h2>
+
+            <p class="work-text">
+                Every great project begins with a simple conversation.  
+                Whether you're building, branding, scaling, or creating something extraordinary —  
+                the best time to start is always now.
+            </p>
+
+            <p class="work-text">
+                Let’s take your ideas from imagination to execution and craft something unforgettable.
+            </p>
+
+            <div class="signature">— Daniel Osondu Chinaza</div>
+        </div>
+
+        
+    <!-- RIGHT SIDE (FORM) -->
+    <div class="work-right">
+      <form id="contactForm">
+        <div class="input-group">
+          <input type="text" name="from_name" required>
+          <label>Your Name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" name="from_email" required>
+          <label>Your Email</label>
+        </div>
+
+        <div class="input-group">
+          <textarea name="message" required></textarea>
+          <label>Your Message</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+      <p id="statusMsg" style="margin-top:15px;"></p>
+    </div>
+
+    </div>
+</section>
+
+<!-- Modal Container -->
+<div id="emailModal" class="email-modal">
+  <div class="email-modal-content">
+    <div id="modalLoading" class="modal-loading">
+      <p>Sending your message...</p>
+    </div>
+    <div id="modalMessage" class="modal-message">
+      <p id="modalText"></p>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Footer Section -->
+<footer id="footer" class="pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+
+      <!-- About / Bio -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <h3 class="footer-title">About Daniel</h3>
+        <p class="footer-bio">
+          Daniel Jason Chinaza Osondu is a transformational force. With a mind wired for innovation and a heart driven by purpose, 
+          he stands at the intersection of intellect and inspiration. His journey is a testament to brilliance meeting boldness.
+        </p>
+      </div>
+
+      <!-- Founder Socials -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <h3 class="footer-title">Founder’s Social Presence</h3>
+        <div class="footer-socials d-flex flex-wrap">
+          <a href="https://instagram.com/itzboy_jason" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://instagram.com/danny_jay_official" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com/itzboy_jason" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://facebook.com/DanielOsondu" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://facebook.com/Itzboyjason" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@Itzboyjason" target="_blank"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <!-- Company / Contact -->
+      <div class="col-lg-4 col-md-12 mb-4">
+        <h3 class="footer-title">Company Presence</h3>
+        <div class="footer-socials d-flex flex-wrap mb-2">
+          <a href="https://instagram.com/polymathicmind" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://instagram.com/thepolymathicminded" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com/PolymathicMindLTD" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="mailto:contact@polymathicmind.com"><i class="fas fa-envelope"></i></a>
+          <a href="#"><i class="fas fa-map-marker-alt"></i> Abuja, Nigeria</a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider">
+
+    <!-- Footer Bottom -->
+    <div class="row mt-3">
+      <div class="col-12 text-center">
+        <p class="footer-note">
+          &copy; 2025 Daniel Jason Chinaza Osondu. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const scrollElements = document.querySelectorAll(".scroll-animation");
+
+  const elementInView = (el, offset = 1) => {
+    const elementTop = el.getBoundingClientRect().top;
+    return elementTop <= (window.innerHeight || document.documentElement.clientHeight) / offset;
+  };
+
+  const displayScrollElement = (element) => {
+    element.classList.add("visible");
+  };
+
+  const handleScrollAnimation = () => {
+    scrollElements.forEach((el, index) => {
+      if (elementInView(el, 1.25)) {
+        setTimeout(() => displayScrollElement(el), index * 150); // staggered animation
+      }
+    });
+  };
+  /* ------------------------------------
+   FILTER FUNCTIONALITY
+--------------------------------------*/
+const filterButtons = document.querySelectorAll('.filter-btn');
+const serviceItems = document.querySelectorAll('.service-item');
+
+filterButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+
+        // remove active from all
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        let filter = btn.getAttribute('data-filter');
+
+        serviceItems.forEach(item => {
+            if (filter === "all" || item.classList.contains(filter)) {
+                item.style.display = "block";
+                setTimeout(() => item.style.opacity = "1", 50);
+            } else {
+                item.style.opacity = "0";
+                setTimeout(() => item.style.display = "none", 350);
+            }
+        });
+    });
+});
+
+/* ------------------------------------
+   LIGHTBOX FUNCTIONALITY
+--------------------------------------*/
+const lightbox = document.querySelector('.lightbox-modal');
+const lightboxImg = document.querySelector('.lightbox-image');
+const lightboxTitle = document.querySelector('.lightbox-title');
+const lightboxDesc = document.querySelector('.lightbox-description');
+const closeBtn = document.querySelector('.lightbox-close');
+
+serviceItems.forEach(item => {
+    item.addEventListener('click', () => {
+        lightbox.style.display = "flex";
+
+        lightboxImg.src = item.style.backgroundImage.slice(5, -2);
+        lightboxTitle.textContent = item.getAttribute('data-title');
+        lightboxDesc.textContent = item.getAttribute('data-description');
+    });
+});
+
+closeBtn.addEventListener('click', () => {
+    lightbox.style.display = "none";
+});
+
+window.addEventListener('click', (e) => {
+    if (e.target.classList.contains('lightbox-modal')) {
+        lightbox.style.display = "none";
+    }
+});
+const track = document.querySelector('.testimonial-track');
+const cards = document.querySelectorAll('.testimonial-card');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+let index = 0;
+const visibleCards = 3; // How many to show at a time
+const cardWidth = cards[0].offsetWidth + 25;
+
+function updateCarousel() {
+    track.style.transform = `translateX(-${index * cardWidth}px)`;
+}
+
+// NEXT button
+nextBtn.addEventListener('click', () => {
+    if (index < cards.length - visibleCards) {
+        index++;
+    } else {
+        index = 0;
+    }
+    updateCarousel();
+});
+
+// PREV button
+prevBtn.addEventListener('click', () => {
+    if (index > 0) {
+        index--;
+    } else {
+        index = cards.length - visibleCards;
+    }
+    updateCarousel();
+});
+
+// ✅ AUTO SLIDE EVERY 4 SECONDS
+setInterval(() => {
+    if (index < cards.length - visibleCards) {
+        index++;
+    } else {
+        index = 0;
+    }
+    updateCarousel();
+}, 4000); // 4 seconds
+emailjs.init("p0S8rWfkM0RhMj0Ad"); // Public Key
+
+const contactForm = document.getElementById("contactForm");
+const emailModal = document.getElementById("emailModal");
+const modalLoading = document.getElementById("modalLoading");
+const modalMessage = document.getElementById("modalMessage");
+const modalText = document.getElementById("modalText");
+const closeModal = document.getElementById("closeModal");
+
+contactForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  // Show modal and loading
+  emailModal.style.display = "flex";
+  modalLoading.style.display = "block";
+  modalMessage.style.display = "none";
+
+  emailjs.sendForm("service_dlxaxig", "template_y73msfe", this)
+    .then(function(response) {
+        // Hide loading, show success message
+        modalLoading.style.display = "none";
+        modalMessage.style.display = "block";
+        modalText.innerText = "Message sent successfully!";
+
+        contactForm.reset();
+    }, function(error) {
+        // Hide loading, show error message
+        modalLoading.style.display = "none";
+        modalMessage.style.display = "block";
+        modalText.innerText = "Failed to send message. Please try again!";
+        console.error(error);
+    });
+});
+
+// Close modal button
+closeModal.addEventListener("click", function() {
+  emailModal.style.display = "none";
+});
+
+// Optional: close modal by clicking outside content
+emailModal.addEventListener("click", function(e) {
+  if (e.target === emailModal) {
+    emailModal.style.display = "none";
+  }
+});
+
+  window.addEventListener("scroll", handleScrollAnimation);
+  window.addEventListener("load", handleScrollAnimation);
+</script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
